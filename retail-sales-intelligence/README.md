@@ -7,7 +7,7 @@ Business question: How do sales, gross profit and margins vary by month, categor
 
 * SQLite: constrained product and order tables, relational join, analytical views, window functions and reconciliation.
 * Excel: transaction detail, formula-based KPI summary and trend chart.
-* Power BI: editable PBIP project (`powerbi/Retail.pbip`), two report pages, embedded synthetic CSV, date table, measures, theme and reproducible instructions in `powerbi/BUILD.md`. Both pages rendered after refresh in Power BI Desktop; representative filters reconciled against the source CSV. Native PBIX export is pending.
+* Power BI: [native PBIX](powerbi/Retail.pbix) and editable PBIP project (`powerbi/Retail.pbip`), two report pages, embedded synthetic CSV, date table, measures, theme and reproducible instructions in `powerbi/BUILD.md`. Both pages rendered after refresh in Power BI Desktop; representative filters reconciled against the source CSV. The PBIX was saved with the refreshed data model.
 
 Run `python build_data.py` to regenerate the fixed-seed simulated 2025 dataset and query results. No real customer information is used. Each order is one product line, and order IDs are unique. Prices and costs are COP. Gross profit excludes overhead, taxes and returns. Margin = total gross profit / total net sales, not average line margin. Discounts were randomly generated and must not be interpreted causally.
 
@@ -16,7 +16,7 @@ Pregunta de negocio: ¿Cómo varían las ventas, utilidad bruta y margen por mes
 
 * SQLite: tablas relacionales de productos y pedidos, validaciones, vistas, funciones ventana y conciliación.
 * Excel: detalle de transacciones, indicadores calculados con fórmulas y gráfico de tendencia.
-* Power BI: proyecto editable PBIP (`powerbi/Retail.pbip`), dos páginas, CSV simulado incorporado, tabla calendario, medidas DAX, tema e instrucciones reproducibles. Ambas páginas se visualizaron después de actualizar en Power BI Desktop y se conciliaron filtros representativos con el CSV. La exportación PBIX nativa está pendiente.
+* Power BI: [archivo PBIX nativo](powerbi/Retail.pbix) y proyecto editable PBIP (`powerbi/Retail.pbip`), dos páginas, CSV simulado incorporado, tabla calendario, medidas DAX, tema e instrucciones reproducibles. Ambas páginas se visualizaron después de actualizar en Power BI Desktop y se conciliaron filtros representativos con el CSV. El PBIX se guardó con el modelo de datos actualizado.
 
 Ejecuta `python build_data.py` para recrear los datos simulados de 2025 y los resultados SQL. Cada pedido contiene una línea de producto. Los valores están en COP. La utilidad bruta no incluye impuestos, devoluciones ni gastos operativos. El margen se calcula sobre los totales, no como promedio de porcentajes. Las diferencias por descuento no prueban causalidad.
 

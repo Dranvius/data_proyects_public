@@ -18,6 +18,8 @@ Margin = sum of profit / sum of net sales. Results are rounded to one decimal. /
 
 ## Runtime evidence / Evidencia de ejecución
 
+Native report / Informe nativo: [Retail.pbix](powerbi/Retail.pbix). Exported in Power BI Desktop, refreshed both tables, verified the executive totals (COP 775,873,250 and COP 229,391,250), and saved the populated model. / Exportado en Power BI Desktop, con ambas tablas actualizadas, totales ejecutivos verificados y modelo poblado guardado.
+
 * [Overview / Ventas](powerbi-overview-real.png)
 * [Discount analysis / Descuentos](powerbi-discounts-real.png)
 * [Online filter / Filtro de canal](powerbi-filter-real.png)
