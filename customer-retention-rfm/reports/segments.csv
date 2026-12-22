@@ -1,0 +1,7 @@
+segment,customers,orders,revenue_cop,avg_recency_days
+Champions,228,1779,439848000,16.9
+Repeat,224,676,163252000,22.4
+At risk,51,165,40602000,72.4
+New / one-time,51,51,13531000,26.6
+Dormant,46,132,34957000,112.4
+

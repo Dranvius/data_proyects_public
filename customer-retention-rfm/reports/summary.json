@@ -1,0 +1,253 @@
+{
+  "customers": 600,
+  "orders": 2803,
+  "revenue_cop": 692190000,
+  "repeat_customers": 526,
+  "repeat_rate": 0.8766666666666667,
+  "average_order_cop": 246946.12914734214,
+  "segments": [
+    {
+      "segment": "Champions",
+      "customers": 228,
+      "orders": 1779,
+      "revenue_cop": 439848000,
+      "avg_recency_days": 16.9
+    },
+    {
+      "segment": "Repeat",
+      "customers": 224,
+      "orders": 676,
+      "revenue_cop": 163252000,
+      "avg_recency_days": 22.4
+    },
+    {
+      "segment": "At risk",
+      "customers": 51,
+      "orders": 165,
+      "revenue_cop": 40602000,
+      "avg_recency_days": 72.4
+    },
+    {
+      "segment": "New / one-time",
+      "customers": 51,
+      "orders": 51,
+      "revenue_cop": 13531000,
+      "avg_recency_days": 26.6
+    },
+    {
+      "segment": "Dormant",
+      "customers": 46,
+      "orders": 132,
+      "revenue_cop": 34957000,
+      "avg_recency_days": 112.4
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort": "2025-01",
+      "month_offset": 0,
+      "activity_month": "2025-01",
+      "cohort_size": 95,
+      "active_customers": 95,
+      "retention_rate": 1.0
+    },
+    {
+      "cohort": "2025-01",
+      "month_offset": 1,
+      "activity_month": "2025-02",
+      "cohort_size": 95,
+      "active_customers": 49,
+      "retention_rate": 0.5157894736842106
+    },
+    {
+      "cohort": "2025-01",
+      "month_offset": 2,
+      "activity_month": "2025-03",
+      "cohort_size": 95,
+      "active_customers": 55,
+      "retention_rate": 0.5789473684210527
+    },
+    {
+      "cohort": "2025-01",
+      "month_offset": 3,
+      "activity_month": "2025-04",
+      "cohort_size": 95,
+      "active_customers": 57,
+      "retention_rate": 0.6
+    },
+    {
+      "cohort": "2025-01",
+      "month_offset": 4,
+      "activity_month": "2025-05",
+      "cohort_size": 95,
+      "active_customers": 60,
+      "retention_rate": 0.631578947368421
+    },
+    {
+      "cohort": "2025-01",
+      "month_offset": 5,
+      "activity_month": "2025-06",
+      "cohort_size": 95,
+      "active_customers": 58,
+      "retention_rate": 0.6105263157894737
+    },
+    {
+      "cohort": "2025-02",
+      "month_offset": 0,
+      "activity_month": "2025-02",
+      "cohort_size": 82,
+      "active_customers": 82,
+      "retention_rate": 1.0
+    },
+    {
+      "cohort": "2025-02",
+      "month_offset": 1,
+      "activity_month": "2025-03",
+      "cohort_size": 82,
+      "active_customers": 42,
+      "retention_rate": 0.5121951219512195
+    },
+    {
+      "cohort": "2025-02",
+      "month_offset": 2,
+      "activity_month": "2025-04",
+      "cohort_size": 82,
+      "active_customers": 41,
+      "retention_rate": 0.5
+    },
+    {
+      "cohort": "2025-02",
+      "month_offset": 3,
+      "activity_month": "2025-05",
+      "cohort_size": 82,
+      "active_customers": 47,
+      "retention_rate": 0.573170731707317
+    },
+    {
+      "cohort": "2025-02",
+      "month_offset": 4,
+      "activity_month": "2025-06",
+      "cohort_size": 82,
+      "active_customers": 45,
+      "retention_rate": 0.5487804878048781
+    },
+    {
+      "cohort": "2025-03",
+      "month_offset": 0,
+      "activity_month": "2025-03",
+      "cohort_size": 98,
+      "active_customers": 98,
+      "retention_rate": 1.0
+    },
+    {
+      "cohort": "2025-03",
+      "month_offset": 1,
+      "activity_month": "2025-04",
+      "cohort_size": 98,
+      "active_customers": 57,
+      "retention_rate": 0.5816326530612245
+    },
+    {
+      "cohort": "2025-03",
+      "month_offset": 2,
+      "activity_month": "2025-05",
+      "cohort_size": 98,
+      "active_customers": 53,
+      "retention_rate": 0.5408163265306123
+    },
+    {
+      "cohort": "2025-03",
+      "month_offset": 3,
+      "activity_month": "2025-06",
+      "cohort_size": 98,
+      "active_customers": 52,
+      "retention_rate": 0.5306122448979592
+    },
+    {
+      "cohort": "2025-04",
+      "month_offset": 0,
+      "activity_month": "2025-04",
+      "cohort_size": 101,
+      "active_customers": 101,
+      "retention_rate": 1.0
+    },
+    {
+      "cohort": "2025-04",
+      "month_offset": 1,
+      "activity_month": "2025-05",
+      "cohort_size": 101,
+      "active_customers": 58,
+      "retention_rate": 0.5742574257425742
+    },
+    {
+      "cohort": "2025-04",
+      "month_offset": 2,
+      "activity_month": "2025-06",
+      "cohort_size": 101,
+      "active_customers": 57,
+      "retention_rate": 0.5643564356435643
+    },
+    {
+      "cohort": "2025-05",
+      "month_offset": 0,
+      "activity_month": "2025-05",
+      "cohort_size": 123,
+      "active_customers": 123,
+      "retention_rate": 1.0
+    },
+    {
+      "cohort": "2025-05",
+      "month_offset": 1,
+      "activity_month": "2025-06",
+      "cohort_size": 123,
+      "active_customers": 64,
+      "retention_rate": 0.5203252032520326
+    },
+    {
+      "cohort": "2025-06",
+      "month_offset": 0,
+      "activity_month": "2025-06",
+      "cohort_size": 101,
+      "active_customers": 101,
+      "retention_rate": 1.0
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2025-01",
+      "orders": 183,
+      "active_customers": 95,
+      "revenue_cop": 45164000
+    },
+    {
+      "month": "2025-02",
+      "orders": 262,
+      "active_customers": 131,
+      "revenue_cop": 64279000
+    },
+    {
+      "month": "2025-03",
+      "orders": 381,
+      "active_customers": 195,
+      "revenue_cop": 94839000
+    },
+    {
+      "month": "2025-04",
+      "orders": 525,
+      "active_customers": 256,
+      "revenue_cop": 127254000
+    },
+    {
+      "month": "2025-05",
+      "orders": 685,
+      "active_customers": 341,
+      "revenue_cop": 167044000
+    },
+    {
+      "month": "2025-06",
+      "orders": 767,
+      "active_customers": 377,
+      "revenue_cop": 193610000
+    }
+  ]
+}
