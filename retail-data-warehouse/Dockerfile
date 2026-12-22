@@ -1,0 +1,9 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY etl.py generate_data.py ./
+COPY sql/ sql/
+COPY data/ data/
+CMD ["python", "etl.py"]
+

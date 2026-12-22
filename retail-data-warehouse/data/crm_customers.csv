@@ -1,0 +1,102 @@
+customer_id,city,segment
+C001,Bogota,Small Business
+C002,Bogota,Consumer
+C003,Barranquilla,Corporate
+C004,Barranquilla,Corporate
+C005,Barranquilla,Consumer
+C006,Bogota,Corporate
+C007,Bogota,Consumer
+C008,Cali,Consumer
+C009,Barranquilla,Consumer
+C010,Barranquilla,Corporate
+C011,Cali,Consumer
+C012,Barranquilla,Small Business
+C013,Cali,Small Business
+C014,Barranquilla,Corporate
+C015,Bogota,Corporate
+C016,Cali,Consumer
+C017,Cali,Small Business
+C018,Barranquilla,Consumer
+C019,Cali,Consumer
+C020,Cali,Small Business
+C021,Barranquilla,Small Business
+C022,Bogota,Small Business
+C023,Barranquilla,Consumer
+C024,Barranquilla,Corporate
+C025,Barranquilla,Small Business
+C026,Cali,Small Business
+C027,Barranquilla,Corporate
+C028,Bogota,Corporate
+C029,Medellin,Consumer
+C030,Bogota,Corporate
+C031,Bogota,Corporate
+C032,Barranquilla,Small Business
+C033,Medellin,Small Business
+C034,Medellin,Consumer
+C035,Barranquilla,Corporate
+C036,Barranquilla,Corporate
+C037,Cali,Corporate
+C038,Barranquilla,Corporate
+C039,Cali,Corporate
+C040,Barranquilla,Small Business
+C041,Barranquilla,Consumer
+C042,Cali,Small Business
+C043,Bogota,Consumer
+C044,Medellin,Corporate
+C045,Barranquilla,Corporate
+C046,Barranquilla,Small Business
+C047,Medellin,Small Business
+C048,Barranquilla,Small Business
+C049,Barranquilla,Small Business
+C050,Bogota,Small Business
+C051,Cali,Small Business
+C052,Bogota,Small Business
+C053,Cali,Small Business
+C054,Medellin,Small Business
+C055,Barranquilla,Consumer
+C056,Cali,Small Business
+C057,Cali,Consumer
+C058,Medellin,Corporate
+C059,Barranquilla,Consumer
+C060,Barranquilla,Consumer
+C061,Bogota,Consumer
+C062,Barranquilla,Corporate
+C063,Bogota,Corporate
+C064,Medellin,Consumer
+C065,Bogota,Corporate
+C066,Bogota,Corporate
+C067,Cali,Corporate
+C068,Cali,Consumer
+C069,Bogota,Small Business
+C070,Barranquilla,Corporate
+C071,Medellin,Corporate
+C072,Medellin,Small Business
+C073,Medellin,Corporate
+C074,Cali,Consumer
+C075,Barranquilla,Corporate
+C076,Medellin,Consumer
+C077,Cali,Corporate
+C078,Barranquilla,Small Business
+C079,Medellin,Corporate
+C080,Medellin,Small Business
+C081,Bogota,Consumer
+C082,Barranquilla,Consumer
+C083,Bogota,Small Business
+C084,Cali,Consumer
+C085,Bogota,Corporate
+C086,Barranquilla,Small Business
+C087,Cali,Small Business
+C088,Cali,Consumer
+C089,Barranquilla,Small Business
+C090,Medellin,Consumer
+C091,Medellin,Small Business
+C092,Cali,Small Business
+C093,Medellin,Corporate
+C094,Bogota,Corporate
+C095,Barranquilla,Consumer
+C096,Medellin,Corporate
+C097,Medellin,Consumer
+C098,Bogota,Small Business
+C099,Medellin,Small Business
+C100,Bogota,Consumer
+
