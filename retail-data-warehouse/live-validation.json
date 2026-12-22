@@ -1,0 +1,150 @@
+{
+  "postgresql_version": "17.12",
+  "facts": {
+    "warehouse_rows": 1000,
+    "unique_lines": 1000,
+    "net_sales": "656846500.00",
+    "cogs": "355540000.00",
+    "gross_profit": "301306500.00"
+  },
+  "runs": [
+    {
+      "status": "success",
+      "source_rows": 1004,
+      "accepted_rows": 1000,
+      "rejected_rows": 4,
+      "warehouse_rows": 1000
+    },
+    {
+      "status": "success",
+      "source_rows": 1004,
+      "accepted_rows": 1000,
+      "rejected_rows": 4,
+      "warehouse_rows": 1000
+    }
+  ],
+  "total_rejected_records": 8,
+  "monthly": [
+    {
+      "year": 2025,
+      "month": 1,
+      "order_lines": 91,
+      "orders": 91,
+      "units": 233,
+      "net_sales": "59939500.00",
+      "gross_profit": "27199500.00",
+      "gross_margin": "0.4538"
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "order_lines": 72,
+      "orders": 72,
+      "units": 196,
+      "net_sales": "57719500.00",
+      "gross_profit": "26229500.00",
+      "gross_margin": "0.4544"
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "order_lines": 93,
+      "orders": 93,
+      "units": 229,
+      "net_sales": "56664000.00",
+      "gross_profit": "26029000.00",
+      "gross_margin": "0.4594"
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "order_lines": 84,
+      "orders": 84,
+      "units": 214,
+      "net_sales": "53065000.00",
+      "gross_profit": "24445000.00",
+      "gross_margin": "0.4607"
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "order_lines": 80,
+      "orders": 80,
+      "units": 203,
+      "net_sales": "50426000.00",
+      "gross_profit": "23496000.00",
+      "gross_margin": "0.4660"
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "order_lines": 88,
+      "orders": 88,
+      "units": 202,
+      "net_sales": "53196000.00",
+      "gross_profit": "24581000.00",
+      "gross_margin": "0.4621"
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "order_lines": 82,
+      "orders": 82,
+      "units": 225,
+      "net_sales": "59624500.00",
+      "gross_profit": "27049500.00",
+      "gross_margin": "0.4537"
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "order_lines": 100,
+      "orders": 100,
+      "units": 246,
+      "net_sales": "63868000.00",
+      "gross_profit": "29423000.00",
+      "gross_margin": "0.4607"
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "order_lines": 70,
+      "orders": 70,
+      "units": 194,
+      "net_sales": "43084000.00",
+      "gross_profit": "19319000.00",
+      "gross_margin": "0.4484"
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "order_lines": 78,
+      "orders": 78,
+      "units": 179,
+      "net_sales": "46458500.00",
+      "gross_profit": "21228500.00",
+      "gross_margin": "0.4569"
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "order_lines": 89,
+      "orders": 89,
+      "units": 222,
+      "net_sales": "64345000.00",
+      "gross_profit": "29710000.00",
+      "gross_margin": "0.4617"
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "order_lines": 73,
+      "orders": 73,
+      "units": 186,
+      "net_sales": "48456500.00",
+      "gross_profit": "22596500.00",
+      "gross_margin": "0.4663"
+    }
+  ],
+  "checks": "PASS"
+}

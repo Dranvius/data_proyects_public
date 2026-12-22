@@ -4,9 +4,11 @@
 
 ![Implemented architecture](architecture.png)
 
-Validation: see [VALIDATION.md](VALIDATION.md) for executed tests, reconciled dry-run totals and pending integration checks.
+Validation: see [VALIDATION.md](VALIDATION.md) for five unit tests, dry-run reconciliation, and two successful live PostgreSQL 17.12 loads. The database retained exactly 1,000 unique fact lines across both runs.
 
-Validación: consulta [VALIDATION.md](VALIDATION.md) para conocer las pruebas ejecutadas y las comprobaciones de integración pendientes.
+Validación: consulta [VALIDATION.md](VALIDATION.md) para conocer cinco pruebas unitarias y dos cargas reales exitosas en PostgreSQL 17.12 (1.000 líneas únicas sin duplicar).
+
+![Live query evidence](postgresql-validation.png)
 
 ## English
 
@@ -31,7 +33,7 @@ docker compose -p alexis-retail-dwh run --rm etl
 docker compose -p alexis-retail-dwh exec postgres psql -U retail_demo -d retail_dw -c "SELECT count(*) FROM gold.fact_sales;"
 ```
 
-Use a unique project name and local-only demo credentials. For an existing isolated PostgreSQL database, install `requirements.txt`, set `DATABASE_URL` securely, then run `python etl.py`. Run the pipeline twice: the warehouse should retain 1,000 lines and the audit should contain two successful runs. Do not point this demonstration at a production database. Local fixtures may be regenerated; no destructive database cleanup is required.
+Use a unique project name and local-only demo credentials. For an existing isolated PostgreSQL database, install `requirements.txt`, set `DATABASE_URL` securely, then run `python etl.py`. Run the pipeline twice in a fresh database, then `python validate_live.py` to assert 1,000 unique lines and two successful runs. PostgreSQL 17.12 was used for the live integration; the default Compose file targets 16. Do not point this demonstration at a production database. Local fixtures may be regenerated; no destructive database cleanup is required.
 
 ## Español
 
@@ -53,4 +55,3 @@ Ejecuta los comandos de reproducción anteriores. El resultado esperado de dos c
 3. Rerun the batch and prove that facts are not duplicated / Repite la carga y demuestra la idempotencia.
 4. Explain Type 1 versus Type 2 dimension changes / Explica la diferencia entre SCD1 y SCD2.
 5. Reconcile fact and staging totals, then execute `sql/03_analysis.sql` / Concilia totales y ejecuta consultas de análisis.
-
