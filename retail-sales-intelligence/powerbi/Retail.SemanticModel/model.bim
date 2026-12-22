@@ -125,14 +125,14 @@
             "lineageTag": "ed887531-741c-586f-9f43-2db89dbaf980"
           },
           {
-            "name": "COGS",
+            "name": "Total COGS",
             "expression": "SUM(Sales[cogs])",
             "formatString": "\"COP \"#,0",
-            "lineageTag": "bf3c62f7-e9d7-55e4-af73-e103e95629b0"
+            "lineageTag": "84942bb1-8142-5187-af2c-3442e542dde7"
           },
           {
             "name": "Gross Profit",
-            "expression": "[Net Sales] - [COGS]",
+            "expression": "[Net Sales] - [Total COGS]",
             "formatString": "\"COP \"#,0",
             "lineageTag": "5acd45e0-4d9b-52dd-99ea-ccf441737833"
           },
