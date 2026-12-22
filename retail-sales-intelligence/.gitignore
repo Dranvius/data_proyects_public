@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+.venv/
+*.db
+*.inspect.ndjson
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+

@@ -1,0 +1,2 @@
+Calendar = ADDCOLUMNS(CALENDAR(DATE(2025,1,1), DATE(2025,12,31)), "Year", YEAR([Date]), "Month", FORMAT([Date],"MMM"), "Month Number", MONTH([Date]), "Year Month", FORMAT([Date],"YYYY-MM"))
+

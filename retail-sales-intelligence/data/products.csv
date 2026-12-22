@@ -1,0 +1,10 @@
+product_id,product,category,list_price,unit_cost
+1,Monitor,Technology,720000,490000
+2,Keyboard,Technology,150000,85000
+3,Headphones,Technology,210000,120000
+4,Desk,Home office,590000,390000
+5,Chair,Home office,420000,280000
+6,Lamp,Home office,95000,55000
+7,Notebook,Stationery,18000,9000
+8,Organizer,Stationery,55000,30000
+

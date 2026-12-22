@@ -1,0 +1,11 @@
+// Create these measures individually in Power BI Desktop on the Sales table.
+Net Sales = SUM(Sales[net_sales])
+COGS = SUM(Sales[cogs])
+Gross Profit = [Net Sales] - [COGS]
+Gross Margin % = DIVIDE([Gross Profit], [Net Sales])
+Orders = DISTINCTCOUNT(Sales[order_id])
+Units = SUM(Sales[quantity])
+Average Order Value = DIVIDE([Net Sales], [Orders])
+Prior Month Sales = CALCULATE([Net Sales], DATEADD(Calendar[Date], -1, MONTH))
+MoM Sales % = DIVIDE([Net Sales] - [Prior Month Sales], [Prior Month Sales])
+
