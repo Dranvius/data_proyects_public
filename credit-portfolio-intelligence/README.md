@@ -2,7 +2,9 @@
 
 **AI-assisted portfolio learning case for Alexis Linares. All loan records are synthetic; this is not a real bank, loan decision model, financial advice, or independent employment experience.**
 
-![Actual Python analytical preview](portfolio-preview.png)
+![Actual Power BI Desktop overview](powerbi-overview-real.png)
+
+**Validated native report / Informe nativo validado:** [Download CreditPortfolio.pbix](powerbi/CreditPortfolio.pbix) · [Segmentation page](powerbi-segments-real.png) · [Filter verification](powerbi-filter-real.png). All records are simulated.
 
 Executed checks and verified figures: [VALIDATION.md](VALIDATION.md). / Pruebas ejecutadas y cifras verificadas: [VALIDATION.md](VALIDATION.md).
 
@@ -18,7 +20,7 @@ This case asks: How did outstanding principal and portfolio at risk evolve durin
 ### Reproduce
 1. `python generate_analyze.py` generates CSV snapshots and summaries, validates unique loan-month keys and reconciles every latest-month category to portfolio totals.
 2. `python -m unittest -v` checks uniqueness, deterministic generation, DPD boundaries, weighted rates, reconciliation and empty population.
-3. `python build_powerbi.py` creates the editable PBIP model with embedded synthetic CSV, DAX measures and report definition. Open `powerbi/CreditPortfolio.pbip` in Power BI Desktop, refresh, compare cards with `reports/summary.json`, test slicers and save as PBIX. Structural checks are performed; Power BI Desktop runtime validation is pending.
+3. `python build_powerbi.py` creates the editable PBIP model with embedded synthetic CSV, DAX measures and report definition. Open `powerbi/CreditPortfolio.pbip` in Power BI Desktop, refresh, compare cards with `reports/summary.json` and test slicers. These steps were executed successfully, with both pages rendered and Auto loan filtering reconciled. The standalone PBIX is included.
 4. Optional: `python build_preview.py` with Pillow renders the Python analysis image from the actual CSV-derived JSON; it is not a Power BI screenshot.
 
 ## Español
@@ -30,7 +32,7 @@ El caso analiza la evolución de los saldos de cartera y la exposición en mora 
 * Tasa de créditos en mora: número de créditos activos con 30+ DPD sobre el total de créditos activos.
 * Los segmentos de riesgo y el comportamiento de pago son supuestos del simulador, no conclusiones causales. El saldo usa un esquema simplificado de repago de capital, sin cálculo de interés amortizado.
 
-Ejecuta los comandos anteriores para generar, validar y explorar los datos. El informe fuente de Power BI incluye medidas al último cierre visible para evitar doble conteo y dos páginas para análisis general y segmentación. La prueba visual y el guardado PBIX requieren Power BI Desktop.
+Ejecuta los comandos anteriores para generar, validar y explorar los datos. El informe fuente de Power BI incluye medidas al último cierre visible para evitar doble conteo y dos páginas para análisis general y segmentación. Se comprobó la actualización, visualización, medidas DAX y filtro de producto en Power BI Desktop. El archivo PBIX nativo y las capturas reales están disponibles arriba.
 
 ## Interview guide / Guía de entrevista
 1. Distinguish a loan-month snapshot from a transaction / Distingue un cierre crédito-mes de una transacción.
@@ -38,4 +40,3 @@ Ejecuta los comandos anteriores para generar, validar y explorar los datos. El i
 3. Explain why months must not be summed / Explica por qué no se suman saldos mensuales.
 4. Filter by product and risk segment and reconcile balances / Filtra por producto y segmento, y concilia los saldos.
 5. Discuss limitations before any real lending decision / Explica las limitaciones antes de cualquier decisión crediticia real.
-
