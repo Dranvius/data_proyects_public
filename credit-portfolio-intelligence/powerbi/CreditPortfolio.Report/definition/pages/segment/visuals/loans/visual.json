@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "loans",
+  "position": {
+    "x": 635,
+    "y": 410,
+    "width": 625,
+    "height": 290,
+    "z": 13,
+    "tabOrder": 13
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Snapshots"
+                    }
+                  },
+                  "Property": "loan_id"
+                }
+              },
+              "queryRef": "Snapshots.loan_id",
+              "nativeQueryRef": "loan_id",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Snapshots"
+                    }
+                  },
+                  "Property": "Outstanding Balance"
+                }
+              },
+              "queryRef": "Snapshots.Outstanding Balance",
+              "nativeQueryRef": "Outstanding Balance",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Snapshots"
+                    }
+                  },
+                  "Property": "PAR30 Balance"
+                }
+              },
+              "queryRef": "Snapshots.PAR30 Balance",
+              "nativeQueryRef": "PAR30 Balance",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Snapshots"
+                    }
+                  },
+                  "Property": "risk_segment"
+                }
+              },
+              "queryRef": "Snapshots.risk_segment",
+              "nativeQueryRef": "risk_segment",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Loan-level detail | Latest filtered month'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
+

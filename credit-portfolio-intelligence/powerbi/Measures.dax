@@ -1,0 +1,16 @@
+Outstanding Balance = VAR Cutoff = CALCULATE(MAX(Snapshots[snapshot_date]), REMOVEFILTERS(Snapshots[dpd_bucket]), REMOVEFILTERS(Snapshots[loan_id])) RETURN CALCULATE(SUM(Snapshots[outstanding_balance]), KEEPFILTERS(Snapshots[snapshot_date] = Cutoff))
+
+PAR30 Balance = VAR Cutoff = CALCULATE(MAX(Snapshots[snapshot_date]), REMOVEFILTERS(Snapshots[dpd_bucket]), REMOVEFILTERS(Snapshots[loan_id])) RETURN CALCULATE(SUM(Snapshots[outstanding_balance]), KEEPFILTERS(Snapshots[snapshot_date] = Cutoff), KEEPFILTERS(Snapshots[days_past_due] >= 30))
+
+PAR90 Balance = VAR Cutoff = CALCULATE(MAX(Snapshots[snapshot_date]), REMOVEFILTERS(Snapshots[dpd_bucket]), REMOVEFILTERS(Snapshots[loan_id])) RETURN CALCULATE(SUM(Snapshots[outstanding_balance]), KEEPFILTERS(Snapshots[snapshot_date] = Cutoff), KEEPFILTERS(Snapshots[days_past_due] >= 90))
+
+PAR30 % = DIVIDE([PAR30 Balance], [Outstanding Balance])
+
+PAR90 % = DIVIDE([PAR90 Balance], [Outstanding Balance])
+
+Active Loans = VAR Cutoff = CALCULATE(MAX(Snapshots[snapshot_date]), REMOVEFILTERS(Snapshots[dpd_bucket]), REMOVEFILTERS(Snapshots[loan_id])) RETURN CALCULATE(DISTINCTCOUNT(Snapshots[loan_id]), KEEPFILTERS(Snapshots[snapshot_date] = Cutoff), KEEPFILTERS(Snapshots[outstanding_balance] > 0))
+
+Delinquent Loans 30+ = VAR Cutoff = CALCULATE(MAX(Snapshots[snapshot_date]), REMOVEFILTERS(Snapshots[dpd_bucket]), REMOVEFILTERS(Snapshots[loan_id])) RETURN CALCULATE(DISTINCTCOUNT(Snapshots[loan_id]), KEEPFILTERS(Snapshots[snapshot_date] = Cutoff), KEEPFILTERS(Snapshots[outstanding_balance] > 0), KEEPFILTERS(Snapshots[days_past_due] >= 30))
+
+Delinquent Loan Rate = DIVIDE([Delinquent Loans 30+], [Active Loans])
+

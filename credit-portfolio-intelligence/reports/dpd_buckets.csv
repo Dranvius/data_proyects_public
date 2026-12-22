@@ -1,0 +1,7 @@
+dpd_bucket,active_loans,outstanding_cop,par30_balance_cop,par90_balance_cop,par30,par90,delinquent_loans_30,delinquent_rate_30
+0 Current,384,6282903562,0,0,0.0,0.0,0,0.0
+1 DPD 1-29,21,394305591,0,0,0.0,0.0,0,0.0
+2 DPD 30-59,30,430541713,430541713,0,1.0,0.0,30,1.0
+3 DPD 60-89,14,333569463,333569463,0,1.0,0.0,14,1.0
+4 DPD 90+,31,698861130,698861130,698861130,1.0,1.0,31,1.0
+

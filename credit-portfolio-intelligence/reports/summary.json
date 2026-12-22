@@ -1,0 +1,174 @@
+{
+  "snapshot_date": "2025-06-30",
+  "total_rows": 2880,
+  "distinct_loans": 480,
+  "active_loans": 480,
+  "outstanding_cop": 8140181459,
+  "par30_balance_cop": 1462972306,
+  "par90_balance_cop": 698861130,
+  "par30": 0.17972232110163824,
+  "par90": 0.08585326181240353,
+  "delinquent_loans_30": 75,
+  "delinquent_rate_30": 0.15625,
+  "monthly": [
+    {
+      "snapshot_month": "2025-01",
+      "active_loans": 480,
+      "outstanding_cop": 9235312663,
+      "par30_balance_cop": 609000000,
+      "par90_balance_cop": 0,
+      "par30": 0.0659425427403096,
+      "par90": 0.0,
+      "delinquent_loans_30": 31,
+      "delinquent_rate_30": 0.06458333333333334
+    },
+    {
+      "snapshot_month": "2025-02",
+      "active_loans": 480,
+      "outstanding_cop": 9025666974,
+      "par30_balance_cop": 1474104180,
+      "par90_balance_cop": 0,
+      "par30": 0.16332357312167764,
+      "par90": 0.0,
+      "delinquent_loans_30": 74,
+      "delinquent_rate_30": 0.15416666666666667
+    },
+    {
+      "snapshot_month": "2025-03",
+      "active_loans": 480,
+      "outstanding_cop": 8807639346,
+      "par30_balance_cop": 1738340314,
+      "par90_balance_cop": 162000000,
+      "par30": 0.19736733598083456,
+      "par90": 0.018393123700458112,
+      "delinquent_loans_30": 88,
+      "delinquent_rate_30": 0.18333333333333332
+    },
+    {
+      "snapshot_month": "2025-04",
+      "active_loans": 480,
+      "outstanding_cop": 8591549213,
+      "par30_balance_cop": 1686298664,
+      "par90_balance_cop": 307486115,
+      "par30": 0.19627410868443104,
+      "par90": 0.03578936782841658,
+      "delinquent_loans_30": 92,
+      "delinquent_rate_30": 0.19166666666666668
+    },
+    {
+      "snapshot_month": "2025-05",
+      "active_loans": 480,
+      "outstanding_cop": 8366972973,
+      "par30_balance_cop": 1691229240,
+      "par90_balance_cop": 645993070,
+      "par30": 0.2021315528874722,
+      "par90": 0.07720750050043218,
+      "delinquent_loans_30": 81,
+      "delinquent_rate_30": 0.16875
+    },
+    {
+      "snapshot_month": "2025-06",
+      "active_loans": 480,
+      "outstanding_cop": 8140181459,
+      "par30_balance_cop": 1462972306,
+      "par90_balance_cop": 698861130,
+      "par30": 0.17972232110163824,
+      "par90": 0.08585326181240353,
+      "delinquent_loans_30": 75,
+      "delinquent_rate_30": 0.15625
+    }
+  ],
+  "risk_segments": [
+    {
+      "risk_segment": "High",
+      "active_loans": 52,
+      "outstanding_cop": 919000085,
+      "par30_balance_cop": 322284734,
+      "par90_balance_cop": 189006948,
+      "par30": 0.35069064656288906,
+      "par90": 0.205665865634822,
+      "delinquent_loans_30": 15,
+      "delinquent_rate_30": 0.28846153846153844
+    },
+    {
+      "risk_segment": "Low",
+      "active_loans": 267,
+      "outstanding_cop": 4478569993,
+      "par30_balance_cop": 596611144,
+      "par90_balance_cop": 335500007,
+      "par30": 0.13321465220650847,
+      "par90": 0.0749123062773131,
+      "delinquent_loans_30": 29,
+      "delinquent_rate_30": 0.10861423220973783
+    },
+    {
+      "risk_segment": "Medium",
+      "active_loans": 161,
+      "outstanding_cop": 2742611381,
+      "par30_balance_cop": 544076428,
+      "par90_balance_cop": 174354175,
+      "par30": 0.19837897259859727,
+      "par90": 0.06357232242521639,
+      "delinquent_loans_30": 31,
+      "delinquent_rate_30": 0.19254658385093168
+    }
+  ],
+  "dpd_buckets": [
+    {
+      "dpd_bucket": "0 Current",
+      "active_loans": 384,
+      "outstanding_cop": 6282903562,
+      "par30_balance_cop": 0,
+      "par90_balance_cop": 0,
+      "par30": 0.0,
+      "par90": 0.0,
+      "delinquent_loans_30": 0,
+      "delinquent_rate_30": 0.0
+    },
+    {
+      "dpd_bucket": "1 DPD 1-29",
+      "active_loans": 21,
+      "outstanding_cop": 394305591,
+      "par30_balance_cop": 0,
+      "par90_balance_cop": 0,
+      "par30": 0.0,
+      "par90": 0.0,
+      "delinquent_loans_30": 0,
+      "delinquent_rate_30": 0.0
+    },
+    {
+      "dpd_bucket": "2 DPD 30-59",
+      "active_loans": 30,
+      "outstanding_cop": 430541713,
+      "par30_balance_cop": 430541713,
+      "par90_balance_cop": 0,
+      "par30": 1.0,
+      "par90": 0.0,
+      "delinquent_loans_30": 30,
+      "delinquent_rate_30": 1.0
+    },
+    {
+      "dpd_bucket": "3 DPD 60-89",
+      "active_loans": 14,
+      "outstanding_cop": 333569463,
+      "par30_balance_cop": 333569463,
+      "par90_balance_cop": 0,
+      "par30": 1.0,
+      "par90": 0.0,
+      "delinquent_loans_30": 14,
+      "delinquent_rate_30": 1.0
+    },
+    {
+      "dpd_bucket": "4 DPD 90+",
+      "active_loans": 31,
+      "outstanding_cop": 698861130,
+      "par30_balance_cop": 698861130,
+      "par90_balance_cop": 698861130,
+      "par30": 1.0,
+      "par90": 1.0,
+      "delinquent_loans_30": 31,
+      "delinquent_rate_30": 1.0
+    }
+  ]
+}
+
